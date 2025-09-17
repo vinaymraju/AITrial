@@ -1,0 +1,2 @@
+# AITrial
+Trying AI Capabilities
